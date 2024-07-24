@@ -1,6 +1,6 @@
 ## Welcome to the ALTRun wiki!
 
-## Notes for ALTRun Options:-
+## Notes for ALTRun Options
 * EnableSendTo: "Whether to create a 'send to' menu"
 * InStartMenu: "Whether to add a shortcut to the start menu"
 * IndexDir: "Index location, use full path or AHK variable starting with A_, must be separated by '|', the path can contain spaces, without quotation marks"
