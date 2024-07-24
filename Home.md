@@ -1,4 +1,4 @@
-## # Welcome to the ALTRun wiki!
+## Welcome to the ALTRun wiki!
 
 ## Notes for ALTRun Options:-
 * EnableSendTo: "Whether to create a 'send to' menu"
