@@ -1,6 +1,20 @@
-## Welcome to the ALTRun wiki!
+## Welcome to the ALTRun Wiki!
 
-## Notes for ALTRun Options
+## ALTRun 配置
+### 常规
+### 索引
+### 界面
+![GUI](https://github.com/user-attachments/assets/d445410c-752b-4101-bcb6-891fb75b55f7)
+* 搜索结果数量
+* 每列宽度 - 设定主界面命令展示区域每列的宽度,单位是像素,用逗号分隔 (例如: 第一列宽度,第二列宽度,第三列宽度,第四列宽度), 宽度值设置为0时为隐藏此列.除了设置为数字之外,也可以设置为 Auto (根据列的内容自动调整宽度), AutoHdr (根据列的内容和标题的文本来自动调整列宽,以其中较宽的为准. 推荐应用于最后一列, 它将被设置为至少和列表中剩余空间的宽度一样.)
+
+
+### 热键
+### Listary
+### 插件
+### 状态统计
+### 关于
+### 配置文件说明 (.ini)
 * EnableSendTo: "Whether to create a 'send to' menu"
 * InStartMenu: "Whether to add a shortcut to the start menu"
 * IndexDir: "Index location, use full path or AHK variable starting with A_, must be separated by '|', the path can contain spaces, without quotation marks"
