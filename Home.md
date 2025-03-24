@@ -1,8 +1,13 @@
 ## Welcome to the ALTRun Wiki!
 
-## ALTRun 配置
+## ALTRun 配置 (待完成)
+
 ### 常规
+![General](https://github.com/user-attachments/assets/ad6733b9-b2f7-4f29-b210-1c74b5190fee)
+
 ### 索引
+![Index](https://github.com/user-attachments/assets/ff9ddd0c-c99c-4920-904c-6c37a5fe23af)
+
 ### 界面
 ![GUI](https://github.com/user-attachments/assets/d445410c-752b-4101-bcb6-891fb75b55f7)
 * 搜索结果数量
@@ -10,10 +15,21 @@
 
 
 ### 热键
+![Hotkey](https://github.com/user-attachments/assets/1cc76c58-6429-4927-a304-a7aa9f64e084)
+
 ### Listary
+![Listary](https://github.com/user-attachments/assets/39b1c43f-988b-43a0-a3a5-ff20b51e378d)
+
 ### 插件
+![Plugins](https://github.com/user-attachments/assets/c5634b7f-b7d1-4107-9ea4-80af178459da)
+
 ### 状态统计
+![Status](https://github.com/user-attachments/assets/72c71206-4d51-4833-bb25-5b7258f96afe)
+
 ### 关于
+![About](https://github.com/user-attachments/assets/1871d59a-40a5-4bf2-809f-cd389cae69cb)
+
+
 ### 配置文件说明 (.ini)
 * EnableSendTo: "Whether to create a 'send to' menu"
 * InStartMenu: "Whether to add a shortcut to the start menu"
