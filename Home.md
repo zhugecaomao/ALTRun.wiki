@@ -5,15 +5,12 @@
 ### 常规
 ![General](https://github.com/user-attachments/assets/504104fe-344d-4ad9-8dbe-8746831619e6)
 
-![General1](https://github.com/user-attachments/assets/8c153f4b-06f7-4df7-944c-43893e61b403)
-
-![General2](https://github.com/user-attachments/assets/52713fb5-a68a-474a-825f-a5175ab0470d)
 
 ### 索引
 ![Index](https://github.com/user-attachments/assets/ff9ddd0c-c99c-4920-904c-6c37a5fe23af)
 
 ### 界面
-![GUI](https://github.com/user-attachments/assets/5885c8c5-8c16-491f-90e0-4e73d2ff68a7)
+![GUI](https://github.com/user-attachments/assets/43ff56d0-f457-4e7f-aa89-4c434db29ffd)
 
 
 * 搜索结果数量
