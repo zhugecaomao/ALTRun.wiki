@@ -1,10 +1,15 @@
-## Welcome to the ALTRun Wiki!
-
-## ALTRun 配置 (待完成)
+## ALTRun 配置 (完善中...)
 
 ### 常规
 ![General](https://github.com/user-attachments/assets/504104fe-344d-4ad9-8dbe-8746831619e6)
 
+文件管理器: 想要 ALTRun 搭配使用的资源管理器, 可带参数
+> Windows 资源管理器 (默认): `Explorer.exe`
+> 
+> Total Commander: `C:\Apps\TotalCMD.exe /O /T /S`
+
+Everything: 搜索工具 Everything 的路径, 可带参数
+> 默认值: `C:\Apps\Everything.exe`
 
 ### 索引
 ![Index](https://github.com/user-attachments/assets/ff9ddd0c-c99c-4920-904c-6c37a5fe23af)
