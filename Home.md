@@ -23,7 +23,7 @@ Everything: 搜索工具 Everything 的路径, 可带参数
 
 
 ### 热键
-![Hotkey](https://github.com/user-attachments/assets/6a9ed53c-ef90-4890-a162-e678971e7a7f)
+<img width="552" height="535" alt="HOTKEY" src="https://github.com/user-attachments/assets/041d9934-983a-4802-a154-a5cc6d276a2e" />
 
 ### Listary
 ![Listary](https://github.com/user-attachments/assets/39b1c43f-988b-43a0-a3a5-ff20b51e378d)
