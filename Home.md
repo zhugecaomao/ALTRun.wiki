@@ -11,8 +11,6 @@
 Everything: 搜索工具 Everything 的路径, 可带参数
 > 默认值: `C:\Apps\Everything.exe`
 
-### 索引
-![Index](https://github.com/user-attachments/assets/ff9ddd0c-c99c-4920-904c-6c37a5fe23af)
 
 ### 界面
 ![GUI](https://github.com/user-attachments/assets/43ff56d0-f457-4e7f-aa89-4c434db29ffd)
@@ -32,6 +30,37 @@ Everything: 搜索工具 Everything 的路径, 可带参数
 
 ### 热键
 <img width="552" height="535" alt="HOTKEY" src="https://github.com/user-attachments/assets/041d9934-983a-4802-a154-a5cc6d276a2e" />
+
+
+### 索引
+![Index](https://github.com/user-attachments/assets/4324da17-83ab-492d-9a80-24e07a7929a7)
+
+索引位置
+> 可以使用 绝对路径 或 AutoHotkey 以 A_ 开头的变量，以 `,` 分隔
+> 
+> 路径可包含空格，无需加引号
+> 
+> 默认值: `A_ProgramsCommon,A_StartMenu,C:\PortableApps`
+> 
+索引文件类型
+> 索引文件类型，以 `,` 分隔
+> 
+> 默认值: `*.lnk,*.exe`
+> 
+索引目录深度
+> 索引目录时搜索的深度, 选择过大深度可能会建立过多命令, 影响性能
+> 
+> `1` = 根目录
+>
+> `2` = 第一层子目录 (默认值)
+> 
+> `3` = 第二层子目录
+> 
+索引排除项
+> 建立索引时排除的项目, 正则表达式, 以 `,` 分隔
+> 
+> 默认值: `Uninstall *`
+> 
 
 ### Listary
 ![Listary](https://github.com/user-attachments/assets/39b1c43f-988b-43a0-a3a5-ff20b51e378d)
