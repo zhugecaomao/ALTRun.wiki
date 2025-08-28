@@ -1,7 +1,8 @@
 ## ALTRun 配置 (完善中...)
 
 ### 常规
-![General](https://github.com/user-attachments/assets/504104fe-344d-4ad9-8dbe-8746831619e6)
+![General](https://github.com/user-attachments/assets/842a5414-07ee-402d-af39-514fdb65745b)
+
 
 文件管理器: 想要 ALTRun 搭配使用的资源管理器, 可带参数
 > Windows 资源管理器 (默认): `Explorer.exe`
